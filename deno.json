@@ -1,0 +1,5 @@
+{
+  "tasks": {
+    "repro": "deno check --unstable-raw-imports --all ."
+  }
+}
